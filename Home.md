@@ -1,12 +1,12 @@
 <html>
 <head>
 	<title>Sky Web Design | HOME</title>
-    <link rel="stylesheet" href="css/Sky Web Design css.css">
-    <link rel="icon" href="img/Sky Web Design.png">
+    <link rel="stylesheet" href="Sky Web Design css.css">
+    <link rel="icon" href="Sky Web Design.png">
 </head>
 <body>
 <header>
-	<img src="img/Sky Web Design.png" width="125px" height="125px">
+	<img src="Sky Web Design.png" width="125px" height="125px">
 	<nav>
 		<ul>
 			<li><a href="#">SERVICES</a></li>
